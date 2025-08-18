@@ -1,0 +1,390 @@
+.navLinks {
+    display: flex;
+    justify-content: space-around;
+    width: 40%;
+    align-items: center;
+}
+.navLinks a{
+    color:#4D4D4D;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+}
+.navLinks a:active{
+    color: blueviolet;
+}
+.navLinksBtn{
+    background-color:#4CAF4F;
+    width: 133px; 
+    height: 36px;
+}
+.navBar{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 59px;
+}
+.mainOne{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 417px;
+    background-color: #F5F7FA;
+}
+#lesson{
+    font-family: sans-serif;
+    font-weight: 600;
+    font-size: 45px;
+    color:#4D4D4D;
+}
+#year{
+    font-family: sans-serif;
+    font-weight: 600;
+    font-size: 45px;
+    color:#4CAF4F;
+}
+#para{
+    height: 12px;
+    font-weight: 400;
+}
+.mainONeTextBtn{
+    font-weight: 500;
+    font-size: 12px;
+    background-color:#4CAF4F;
+    height: 36px;
+    width: 90px;
+}
+.sectionClient{
+    text-align: center;
+    height: 54px;
+    margin-bottom: 40px;
+}
+#clientTxt{
+    font-family: sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    color:#4D4D4D;
+}
+#clientPara{
+    font-size: 12px;
+    font-weight: 400;
+    color:#717171;
+}
+.sectionIcon{
+    display: flex;
+    justify-content: space-around;
+}
+.sectionManage{
+    margin-top: 40px;
+    font-weight: 600;
+    font-size: 25px;
+    color: #4D4D4D;
+    text-align: center;
+}
+#manageText{
+    text-align: center;
+}
+#whoText{
+    font-weight: 400;
+    font-size: 12px;
+    color: #717171;
+}
+.sectionCard{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 170px;
+}
+.Card{
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    transition: box-shadow 0.3s;
+    box-shadow: 0 0 0 2px transparent ;
+    width: 208px;
+    height: 208px;
+    text-align: center;
+}
+.cardIcon{
+    width: 45px;
+    height: 39px;
+}
+.cardTitle{
+    font-weight: 700;
+    font-style: bold;
+    font-size: 20px;
+    line-height: 25px; 
+    color: #4D4D4D;
+}
+.cardDesc{
+    font-weight: 400;
+    font-size: 10px;
+    line-height: 14px;
+    color: #717171;
+}
+.mainThree{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+}
+.mainThreeTxt{
+    height: 189px;
+    width: 419px;
+}
+.mainThreeImg{
+    width: 308px;
+    height: 301px;
+}
+.mainThreeHeading{
+    font-weight: 600;
+    font-size: 25px;
+    line-height: 31px;
+    color: #4D4D4D;
+}
+.mainThreePara{
+    font-weight: 400;
+    font-size: 10px;
+    line-height: 14px;
+    color: #717171;
+}
+.mainThreeBtn{
+    width: 106px;
+    height: 37px;
+    background-color: #4CAF4F;
+    color: #FFFFFF;
+    border-color: #4CAF4F;
+    border-radius: 3px;
+    gap: 7px;
+}
+.mainFour{
+    background-color: #F5F7FA;
+    height: 203px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.mainFourTxt{
+    width: 376px;
+    height: 85px;
+    gap: 6px;
+}
+.mainFourHeading{
+    color: #4D4D4D;
+    font-weight: 600;
+    font-size: 25px;
+    line-height: 31px;
+    font-family: inherit;
+}
+.mainFourHeadingGreen{
+    color: #4CAF4F;
+    font-weight: 600;
+    font-size: 25px;
+    line-height: 31px;
+    font-family: inherit;    
+}
+.mainFourPara{
+    color: #18191F;
+    font-weight: 400;
+    font-size: 11px;
+    line-height: 17px;    
+}
+.mainFourSections{
+    width: 376px;
+    height: 114px;
+}
+.statsContainer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+.statox{
+    flex: 1 1 calc(50% - 20px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.statIcon{
+    width: 28px;
+    height: 28px;
+}
+.statNumber{
+   font-size: 20px;
+   font-weight: 700;
+   color: #333;
+}
+.statLabel{
+   font-size: 14px;
+   color: #555;
+}
+.mainFive{
+    width: 1003px;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 200px;
+}
+#imgFive{
+    width: 308px;
+    height: 302px;
+    padding-left: 200px;
+}
+.sectionHeading{
+    width: 460px;
+    height: 316px;
+    gap: 20px;
+    padding-top: 50px;
+}
+.FiveHeading{
+    color: #4D4D4D;
+    width: 418px;
+    height: 62px;
+    font-weight: 600;
+}
+.FiveHeadingPara{
+    width: 418px;
+    height: 84px;
+    font-weight: 400;
+    font-size: 10px;
+    line-height: 14px;
+    color: #717171;
+}
+.mainFiveBtn{
+    width: 106px;
+    height: 36px;
+    background-color: #4CAF4F;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 3px;
+}
+.mainSix{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: #F5F7FA;
+    height: 271px;
+    gap: 5px;
+}
+.mainSixExplanation{
+    width: 525px;
+    height: 225px;
+}
+#SixImg{
+    width: 227px;
+    height: 227px;
+    padding-top: 20px;
+}
+.mainSixParaOne{
+    width: 521px;
+    font-weight: 500;
+    color: #717171;
+    font-size: 11px;
+    line-height: 17px;
+}
+.mainName{
+    font-weight: 600;
+    font-size: 14px;
+    color: #4CAF4F ;
+}
+.mainSixParaTwo{
+    color: #89939E;
+    font-weight: 400;
+    font-size: 11px;
+}
+.SeventhHeader{
+    text-align: center;
+    height: 88px;
+    width: 437px;
+    margin: 0 auto;
+}
+.seventhHeaderHeading{
+    color: #4D4D4D;
+    font-weight: 600;
+}
+.SeventhHeaderPara{
+    color: #717171;
+    font-weight: 400;
+    font-size: 11px;
+}
+.CardsSection{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.SeventImg{
+    width: 256px;
+    height: 255px;
+}
+.footerhead{
+    height: 210px;
+    background-color: #F5F7FA;
+    text-align: center;
+    padding-top: 15px;
+}
+.FooterHeading{
+    color: #263238;
+    font-weight: bold;
+    font-style: inherit;
+}
+.footerBtn{
+    width: 125px;
+    height: 37px;
+    background-color: #4CAF4F;
+    color: #F5F7FA;
+    border: none;
+    border-radius: 3px;
+    font-weight: 500;
+    font-size: 11px;
+}
+.FooterEnd{
+    background-color: #263238;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding-left: auto;
+    padding-right: auto;
+}
+.FooterLogo{
+    display: flex;
+    align-items: center;
+}
+.NexImg{
+    width: 30px;
+    height: 21px;
+}
+.NameIcon{
+    color: #F5F7FA;
+    width: 96px;
+    height: 18px;
+}
+.FooterPara{
+    color: #F5F7FA;
+    width: 244px;
+    font-size: 10px;
+    font-weight: 400;
+}
+.SocialIcons{
+    width: 22px;
+    height: 22px;
+}
+.FooterLeftSide{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    width: 450px;
+    color: #F5F7FA;
+}
+.LeftSide{
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.ParaSide{
+    font-weight: 400;
+    font-size: 10px;
+    color: #F5F7FA;
+}
